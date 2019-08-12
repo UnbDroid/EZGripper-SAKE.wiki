@@ -1,21 +1,21 @@
 # Welcome to the EZGripper-SAKE wiki!
 
-First of all, as of this day, the supplier website isn't working, so I'll be putting some links that are useful.
+Antes de tudo, o site da SAKE Robotics ta meio bugado agora, então aqui tem alguns links úteis.
 
-## WindowsApp for Testing 1st time:
+## WindowsApp Para testes:
 https://sakerobotics.com/download/ezgripperapp-for-windows-10/?wpdmdl=814&refresh=5d50d955916251565579605
 
-## GitHub from Supplier
+## GitHub da SAKE
 https://github.com/SAKErobotics
 
-## CSharp lib from Supplier
+## CSharp lib da SAKE
 https://github.com/SAKErobotics/ezgripper-csharp
 
-## Driver lib to work with ROS
+## Driver lib para ROS
 https://github.com/SAKErobotics/EZGripper
 
-## Driver lib that doesn't need ROS
+## Driver lib que não precisa de ROS
 https://github.com/SAKErobotics/libezgripper
 
-## Extension for Universal Robots(I'm not sure how to use this yet)
+## Extension for Universal Robots(Ainda não sei o que é isso)
 https://github.com/SAKErobotics/ezgripper-ur
